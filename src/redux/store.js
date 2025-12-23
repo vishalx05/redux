@@ -1,6 +1,8 @@
 import { createStore } from "redux";
-
-const store=createStore();
+import { productReducer } from "./reducer/productReducer";
+const store=createStore(
+    productReducer
+);
 
 
 export default store;
